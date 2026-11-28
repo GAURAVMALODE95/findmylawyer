@@ -1,0 +1,16 @@
+---
+description: SEO and technical foundation rules for every page
+alwaysApply: true
+---
+
+# SEO rules (FindMyLawyer)
+
+- Every new page must export metadata via `buildMetadata()` from `@/lib/seo`.
+- Every page must have exactly one `<h1>`, semantic HTML, and a canonical URL (via `buildMetadata`).
+- Every indexable URL must be added to `getSitemapEntries()` in `@/lib/sitemap-data`.
+- Indexable content is server-rendered or statically generated — never client-only fetched for primary content.
+- Use `next/image` and `next/font`. Provide descriptive `alt` text for images.
+- URLs are stable, lowercase, hyphenated. Changed URLs require a 301 in `src/lib/redirects.ts`.
+- Private routes (`/api`, `/admin`, `/dashboard`, `/login`) must be `noindex` and disallowed in `robots.ts`.
+- Add the matching JSON-LD builder from `@/lib/schema` for the page type (Organization, WebSite, LocalBusiness, LegalService, BreadcrumbList, FAQPage, Article, Person, Service).
+- Site name, URL, locale, and analytics IDs come only from `@/config/site` — no hardcoded branding/URLs elsewhere.

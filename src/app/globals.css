@@ -1,26 +1,88 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Modern Jurist Editorial palette */
+  --color-navy-deep: #001835;
+  --color-navy: #142d4e;
+  --color-navy-secondary: #315c88;
+  --color-navy-soft: #eff4ff;
+  --color-navy-tint: #e6eeff;
+  --color-gold: #b69456;
+  --color-gold-dark: #7d5f29;
+  --color-gold-soft: #f9f3e6;
+  --color-highlight: #fff3c4;
+
+  /* Neutral surfaces & ink */
+  --color-bg: #f8f9ff;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #eff4ff;
+  --color-ink: #0f1c2d;
+  --color-muted: #44474e;
+  --color-outline: #74777f;
+  --color-border: #d6dde8;
+  --color-border-strong: #b8c2d1;
+
+  /* Radii */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+
+  /* Subtle elevation */
+  --shadow-card: 0 1px 2px 0 rgb(0 24 53 / 0.05);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy-deep: var(--color-navy-deep);
+  --color-navy: var(--color-navy);
+  --color-navy-secondary: var(--color-navy-secondary);
+  --color-navy-soft: var(--color-navy-soft);
+  --color-navy-tint: var(--color-navy-tint);
+  --color-gold: var(--color-gold);
+  --color-gold-dark: var(--color-gold-dark);
+  --color-gold-soft: var(--color-gold-soft);
+  --color-highlight: var(--color-highlight);
+
+  --color-bg: var(--color-bg);
+  --color-surface: var(--color-surface);
+  --color-surface-subtle: var(--color-surface-subtle);
+  --color-ink: var(--color-ink);
+  --color-muted: var(--color-muted);
+  --color-outline: var(--color-outline);
+  --color-border: var(--color-border);
+  --color-border-strong: var(--color-border-strong);
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, Cambria, "Times New Roman",
+    Times, serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-bg);
+    color: var(--color-ink);
   }
-}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--color-navy);
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold-dark);
+    outline-offset: 2px;
+  }
 }

@@ -1,0 +1,8 @@
+# FindMyLawyer
+
+Site: https://findmylawyer.in
+Description: Structured, plain-language Indian legal information covering legal guides, Indian laws, court resources, and legal aid.
+
+## Scope
+- Informational legal platform focused on India
+- General legal information only; does not provide legal advice or legal representation
