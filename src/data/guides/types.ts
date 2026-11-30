@@ -5,7 +5,9 @@ export type GuideCategory =
   | "Family Law"
   | "Consumer Law"
   | "Labour & Employment"
-  | "Civil & Recovery";
+  | "Civil & Recovery"
+  | "Constitutional Law"
+  | "Everyday Law";
 
 export type StatuteMapping = {
   subject: string;

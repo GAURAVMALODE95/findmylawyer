@@ -10,7 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "Indian Legal Procedure Guides & Law Explainers",
   description:
-    "Plain-language, statute-verified Indian legal guides covering Anticipatory Bail (BNSS 482), Cheque Bounce (Section 138 NI Act), Ancestral Property, Mutual Consent Divorce, Consumer Court E-Daakhil, and more.",
+    "Plain-language Indian legal guides on delimitation, recovering money lent to a friend, private defence, call recording, marriage registration, and everyday questions such as barefoot driving, a parked car, beach sand, and burning currency.",
   path: "/guides",
 });
 
@@ -49,8 +49,8 @@ export default function GuidesIndexPage() {
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted sm:text-base">
             Structured, plain-language legal explainers mapped to current Indian
             statutes — including the Bharatiya Nyaya Sanhita (BNS), Bharatiya
-            Nagarik Suraksha Sanhita (BNSS), NI Act, Hindu Marriage Act, Hindu
-            Succession Act, Consumer Protection Act 2019, and CPC.
+            Nagarik Suraksha Sanhita (BNSS), the Constitution, the Motor
+            Vehicles Act, family-law Acts, and the Code of Civil Procedure.
           </p>
 
           <div className="mt-5 flex flex-wrap gap-2 border-t border-border/70 pt-4 text-xs">

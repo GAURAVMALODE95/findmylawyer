@@ -566,9 +566,9 @@ export const GUIDES_BATCH_2: LegalGuide[] = [
       },
     ],
     relatedSlugs: [
+      "recover-money-from-friend-india",
       "cheque-bounce-section-138-ni-act",
       "unpaid-salary-wrongful-termination-india",
-      "tenant-eviction-security-deposit-india",
     ],
   },
   {
