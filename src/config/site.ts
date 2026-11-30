@@ -10,7 +10,10 @@ export const SITE = {
   email: "",
   themeColor: "#142D4E",
   backgroundColor: "#FAFAF7",
-  verification: { google: "", bing: "" },
+  verification: {
+    google: "G0eP3kT0epXDoig4oSjp1JIZOoVV282N1S4NV6APHjU",
+    bing: "",
+  },
   analytics: {
     ga4: process.env.NEXT_PUBLIC_GA4_ID ?? "",
     plausibleDomain: process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN ?? "",
