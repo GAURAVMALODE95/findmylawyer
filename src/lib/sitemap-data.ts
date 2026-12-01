@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { LEGAL_GUIDES } from "@/data/guides";
+import { LOK_SABHA_LIVE } from "@/data/live";
 import { absoluteUrl } from "@/lib/seo";
 
 export type SitemapEntry = MetadataRoute.Sitemap[number];
@@ -28,6 +29,12 @@ export function getSitemapEntries(): SitemapEntry[] {
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.95,
+    },
+    {
+      url: absoluteUrl(LOK_SABHA_LIVE.path),
+      lastModified: new Date(LOK_SABHA_LIVE.sittingDate),
+      changeFrequency: "daily",
+      priority: 0.9,
     },
     ...guideEntries,
   ];

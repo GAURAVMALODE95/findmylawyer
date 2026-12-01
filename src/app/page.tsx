@@ -11,11 +11,13 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { Container } from "@/components/layout/Container";
+import { LokSabhaLivePlayer } from "@/components/live/LokSabhaLivePlayer";
 import { AdvocateDirectoryBox } from "@/components/portal/AdvocateDirectoryBox";
 import { CopyCitationButton } from "@/components/portal/CopyCitationButton";
 import { PortalSearch } from "@/components/portal/PortalSearch";
 import { SITE } from "@/config/site";
 import { LEGAL_GUIDES } from "@/data/guides";
+import { LOK_SABHA_LIVE } from "@/data/live";
 import {
   BARE_ACTS,
   COURT_JURISDICTIONS,
@@ -30,7 +32,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   title: `${SITE.name}.in — Indian Legal Information System`,
-  description: SITE.description,
+  description: `${SITE.description} Watch ${LOK_SABHA_LIVE.title} on FindMyLawyer. When the sitting ends, the recording will be available later.`,
   path: "/",
 });
 
@@ -60,6 +62,35 @@ export default function Home() {
 
           <PortalSearch />
         </div>
+      </section>
+
+      <section
+        id="lok-sabha-live"
+        aria-labelledby="lok-sabha-live-heading"
+        className="scroll-mt-14 border-b border-border bg-navy-soft/50 py-6 sm:py-8"
+      >
+        <Container className="flex max-w-4xl flex-col gap-3">
+          <p className="inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-gold-dark">
+            <span className="inline-block h-2 w-2 rounded-full bg-red-600" aria-hidden="true" />
+            Live today · 1 December 2026
+          </p>
+          <h2
+            id="lok-sabha-live-heading"
+            className="font-serif text-2xl font-bold text-navy sm:text-3xl"
+          >
+            <Link href={LOK_SABHA_LIVE.path} className="hover:underline">
+              {LOK_SABHA_LIVE.title}
+            </Link>
+          </h2>
+          <p className="max-w-2xl text-sm leading-relaxed text-muted">
+            {LOK_SABHA_LIVE.description}{" "}
+            <Link href={LOK_SABHA_LIVE.path} className="font-semibold text-navy hover:underline">
+              Open the full live page
+            </Link>
+            .
+          </p>
+          <LokSabhaLivePlayer playerId="lok-sabha-home-player" />
+        </Container>
       </section>
 
       {/* Primary Utilitarian Dual Column Workspace (70% Content / 30% Utility) */}

@@ -166,6 +166,53 @@ export function personSchema({
   };
 }
 
+export type VideoObjectSchemaInput = {
+  name: string;
+  description: string;
+  path: string;
+  embedUrl: string;
+  contentUrl: string;
+  thumbnailUrl: string;
+  uploadDate: string;
+  publisherName: string;
+  publisherUrl?: string;
+};
+
+export function videoObjectSchema({
+  name,
+  description,
+  path,
+  embedUrl,
+  contentUrl,
+  thumbnailUrl,
+  uploadDate,
+  publisherName,
+  publisherUrl,
+}: VideoObjectSchemaInput): Thing {
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name,
+    description,
+    url: absoluteUrl(path),
+    embedUrl,
+    contentUrl,
+    thumbnailUrl,
+    uploadDate,
+    publication: {
+      "@type": "BroadcastEvent",
+      isLiveBroadcast: true,
+      name,
+      startDate: uploadDate,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: publisherName,
+      ...(publisherUrl ? { url: publisherUrl } : {}),
+    },
+  };
+}
+
 export type ServiceSchemaInput = {
   name: string;
   description: string;

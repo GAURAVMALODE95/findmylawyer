@@ -15,6 +15,7 @@ import {
   ShieldAlert,
 } from "lucide-react";
 import { Container } from "@/components/layout/Container";
+import { LokSabhaLiveNotice } from "@/components/live/LokSabhaLivePlayer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SITE } from "@/config/site";
 import {
@@ -110,6 +111,10 @@ export default async function GuideDetailPage({ params }: GuidePageProps) {
         <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
           {/* MAIN ARTICLE COLUMN (70%) */}
           <article className="flex flex-col gap-6 lg:col-span-8">
+            {guide.slug ===
+            "delimitation-bill-india-2026-constitution-amendment" ? (
+              <LokSabhaLiveNotice />
+            ) : null}
             {/* Title & Direct Answer Header */}
             <header className="border border-border bg-surface p-5 sm:p-7">
               <div className="flex flex-wrap items-center gap-3 font-mono text-[11px] text-outline">

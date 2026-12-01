@@ -8,6 +8,7 @@ export type NavItem = {
  */
 export const PRIMARY_NAV: NavItem[] = [
   { label: "Home", href: "/" },
+  { label: "Lok Sabha Live", href: "/lok-sabha-live" },
   { label: "Search Laws", href: "/#search" },
   { label: "Judgments", href: "/#judgments" },
   { label: "Indian Acts", href: "/#bare-acts" },
